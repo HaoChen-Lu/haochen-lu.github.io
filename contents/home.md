@@ -16,5 +16,11 @@ I'm currently pursuing a Master's degree in XX at the Department of XX, XX Unive
 **XX University**, Honours Bachelor of XX (XX – XX)  
 • GPA: XX/XX (top XX%)  
 
+**Zhejiang University**, Exchange Student (2025 – 2026)
+
+**Hangzhou City University**, B.Eng. in Computer Science and Technology (Elite Innovation Class) (2023 – Present)
+
+• GPA: 3.94/4.0 (2/10)
+
 #### Research Interests  
 XX, XX, XX, XX.
